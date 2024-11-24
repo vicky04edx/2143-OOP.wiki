@@ -23,3 +23,5 @@ public:
     virtual ~Shape() {} // Virtual destructor
 };
 ```
+
+![image](https://github.com/user-attachments/assets/3afbb39e-169a-40df-ab9e-f014b1d7c772)
