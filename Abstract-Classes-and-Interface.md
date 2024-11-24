@@ -9,3 +9,15 @@
 1. Used for creating a common base for related classes.
 2. Can have member variables, constructors, and concrete methods.
 3. Includes at least one pure virtual method (in C++ is indicated by = 0).
+
+### Code example: 
+
+#include <iostream>
+using namespace std;
+
+// Abstract class
+class Shape {
+public:
+    virtual void draw() = 0; // Pure virtual function
+    virtual ~Shape() {} // Virtual destructor
+};
