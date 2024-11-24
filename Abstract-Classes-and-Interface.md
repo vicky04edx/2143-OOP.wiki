@@ -37,6 +37,39 @@ public:
 - Does not include implementations or state (no member variables).
 - A class can implement multiple interfaces and makes it flexible.
 
+### Code Example: 
+```cpp
+#include <iostream>
+using namespace std;
+
+// Interface in C++ (class with only pure virtual functions)
+class Printable {
+public:
+    virtual void print() = 0; // Pure virtual function
+    virtual ~Printable() {}
+};
+
+// Interface
+class Saveable {
+public:
+    virtual void save() = 0; // Pure virtual function
+    virtual ~Saveable() {}
+};
+
+// Class implementing multiple interfaces
+class Document : public Printable, public Saveable {
+public:
+    void print() override {
+        cout << "Printing the document." << endl;
+    }
+
+    void save() override {
+        cout << "Saving the document." << endl;
+    }
+};
+
+```
+
 ![image](https://github.com/user-attachments/assets/3afbb39e-169a-40df-ab9e-f014b1d7c772)
 - Image from: https://www.geeksforgeeks.org/difference-between-abstract-class-and-interface-in-java/ 
 
