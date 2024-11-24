@@ -1,8 +1,8 @@
 # Abstract Classes and Interface
 
-- An abstract class is a class that cannot be instantiated directly. 
-- It serves as a blueprint for other classes, allowing you to define methods that must be implemented by derived classes. 
-- Abstract classes can include both fully implemented methods and pure virtual methods (methods without implementation).
+- An abstract class is a type of class that you cannot create directly. 
+- It acts as a template for other classes and allows you to define methods that must be completed by those classes. 
+- Abstract classes can have both fully developed methods and pure virtual methods, which are methods that do not have an implementation.
 
 ### Key Points:
 
