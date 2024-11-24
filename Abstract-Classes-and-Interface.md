@@ -40,5 +40,9 @@ public:
 ![image](https://github.com/user-attachments/assets/3afbb39e-169a-40df-ab9e-f014b1d7c772)
 - Image from: https://www.geeksforgeeks.org/difference-between-abstract-class-and-interface-in-java/ 
 
-|ABSTRACT CLASSES|INTERFACES|
-|---------------------------|
+|  #  | ABSTRACT CLASS | INTERFACE |
+| :-: | ----------- | ---------------------- |
+|  1  | Can have both abstract and concrete methods. | All methods are abstract.  |
+|  2  | Can include member variables. | Member variables are not allowed.    |
+|  3  | A class can inherit only one abstract class.| A class can implement multiple interfaces.  |
+|  4  |Used to share behavior among related classes. | Used to enforce a contract. |
