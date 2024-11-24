@@ -1,5 +1,7 @@
 # Abstract Classes and Interface
 
+## Abstract Classes
+
 - An abstract class is a type of class that you cannot create directly. 
 - It acts as a template for other classes and allows you to define methods that must be completed by those classes. 
 - Abstract classes can have both fully developed methods and pure virtual methods, which are methods that do not have an implementation.
@@ -24,4 +26,16 @@ public:
 };
 ```
 
+## Interfaces
+
+- It defines a contract for classes, outlining a set of methods that these classes must have. 
+- In C++, an interface is usually created with a class that includes only pure virtual functions and no member variables.
+
+### Key Points:
+
+- Provides a way to achieve full abstraction.
+- Does not include implementations or state (no member variables).
+- A class can implement multiple interfaces and makes it flexible.
+
 ![image](https://github.com/user-attachments/assets/3afbb39e-169a-40df-ab9e-f014b1d7c772)
+- Image from: https://www.geeksforgeeks.org/difference-between-abstract-class-and-interface-in-java/ 
