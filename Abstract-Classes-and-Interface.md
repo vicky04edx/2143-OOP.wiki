@@ -12,7 +12,7 @@
 
 ### Code example: 
 
-#include <iostream>
+``#include <iostream>
 using namespace std;
 
 // Abstract class
@@ -20,4 +20,4 @@ class Shape {
 public:
     virtual void draw() = 0; // Pure virtual function
     virtual ~Shape() {} // Virtual destructor
-};
+};``
