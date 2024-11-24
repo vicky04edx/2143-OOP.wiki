@@ -39,3 +39,6 @@ public:
 
 ![image](https://github.com/user-attachments/assets/3afbb39e-169a-40df-ab9e-f014b1d7c772)
 - Image from: https://www.geeksforgeeks.org/difference-between-abstract-class-and-interface-in-java/ 
+
+|ABSTRACT CLASSES|INTERFACES|
+|---------------------------|
