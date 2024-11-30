@@ -12,7 +12,7 @@
 
 ### Code Example
 
-```
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -57,5 +57,5 @@ int main() {
 ![image](https://github.com/user-attachments/assets/fe63f520-0c6a-4d31-8094-0589ba46eea9)
 Image from: https://www.geeksforgeeks.org/abstraction-in-cpp/ 
 
-### How it differs from Encapsulation:
+### How it differs from Encapsulation?
 - Abstraction focuses on hiding the implementation, but encapsulation focuses on hiding the data and ensuring controlled access via methods.
