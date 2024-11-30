@@ -57,4 +57,22 @@ int main() {
 }
 ```
 
+|  #  | CLASS VARIABLE | INTERFACE |
+| :-: | ----------- | ---------------------- |
+|  1  | Shared across all instances. | Unique to each instance. |
+|  2  | Allocated once when the class is loaded. | Allocated separately for each object.|
+|  3  | Accessed via class name or instance.| Accessed only via instance.  |
+
+### Real-World Analogy
+
+Consider a company:
+- Each employee has their own name (instance variable).
+- The company has a total number of employees (class variable) that is shared across all employees.
+
+### Best use of class variables:
+
+- Use class variables sparingly to avoid unintentional shared states.
+- Initialize class variables explicitly to ensure clarity.
+- Use class variables for constants or shared counters.
+
 Source: https://www.geeksforgeeks.org/difference-between-instance-variable-and-class-variable/ 
