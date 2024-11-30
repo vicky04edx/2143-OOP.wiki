@@ -69,3 +69,11 @@ public:
     }
 };
 ```
+
+Sources:
+
+https://www.geeksforgeeks.org/difference-between-constructor-and-destructor-in-c/ 
+
+https://www.learncpp.com/cpp-tutorial/destructors/ 
+
+https://www.learncpp.com/cpp-tutorial/introduction-to-constructors/
