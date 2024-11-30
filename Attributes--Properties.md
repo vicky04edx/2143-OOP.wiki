@@ -63,4 +63,9 @@ int main() {
 }
 
 ```
+### Best Practices
+- Use meaningful names for attributes that clearly describe their purpose.
+- Make attributes private or protected to enforce encapsulation.
+- Use getter and setter methods (or properties in languages that support them) for controlled access.
+
 Source: https://stackoverflow.com/questions/16751269/oop-terminology-class-attribute-property-field-data-member 
