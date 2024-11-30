@@ -58,5 +58,19 @@ int main() {
     return 0;
 }
 ```
-Classes vs. Objects;
+### Classes vs. Objects:
 
+|  #  | CLASS | OBJECT |
+| :-: | ----------- | ---------------------- |
+|  1  | Blueprint for creating objects. | Instance of a class. |
+|  2  | No memory allocated until an object is created. | Allocates memory for its attributes.   |
+|  3  | Shared structure and behavior for all objects.| Unique state for each instance. |
+
+### How to use them?
+
+- Define classes to encapsulate related data and behavior.
+- Use meaningful names for both classes and objects.
+- Keep methods and attributes cohesive, ensuring they are relevant to the class's purpose.
+- Avoid hardcoding object data—use constructors to initialize attributes.
+
+Source: https://www.geeksforgeeks.org/difference-between-class-and-object/ 
