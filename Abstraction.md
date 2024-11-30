@@ -55,6 +55,7 @@ int main() {
 ```
 
 ![image](https://github.com/user-attachments/assets/fe63f520-0c6a-4d31-8094-0589ba46eea9)
+
 Image from: https://www.geeksforgeeks.org/abstraction-in-cpp/ 
 
 ### How it differs from Encapsulation?
