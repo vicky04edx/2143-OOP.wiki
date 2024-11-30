@@ -9,7 +9,7 @@ An instance of a class. Objects are created from classes and represent specific 
 
 In simpler terms, a class is the blueprint, and an object is the constructed item based on the blueprint.
 
-### Characteristics:
+## Characteristics:
 1. Classes:
 - Define attributes (data members) and methods (functions).
 - Can include access modifiers (e.g., public, private, protected) to enforce encapsulation.
