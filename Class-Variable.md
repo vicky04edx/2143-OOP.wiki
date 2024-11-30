@@ -57,7 +57,7 @@ int main() {
 }
 ```
 
-|  #  | CLASS VARIABLE | INTERFACE |
+|  #  | CLASS VARIABLE | INSTANCE VARIABLE |
 | :-: | ----------- | ---------------------- |
 |  1  | Shared across all instances. | Unique to each instance. |
 |  2  | Allocated once when the class is loaded. | Allocated separately for each object.|
