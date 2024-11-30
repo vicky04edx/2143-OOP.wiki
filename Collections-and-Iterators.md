@@ -8,7 +8,7 @@
 - Common operations include adding, removing, searching, and sorting elements.
 - Examples: arrays, linked lists, stacks, queues, hash maps.
 
-##Iterators:
+## Iterators:
 - An iterator is an object that allows traversal through the elements of a collection, one element at a time, without exposing the underlying structure of the collection.
 
 ### Characteristics:
