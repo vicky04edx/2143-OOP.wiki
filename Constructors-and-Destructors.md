@@ -49,3 +49,23 @@ public:
     }
 };
 ```
+## Destructors:
+
+### Characteristics:
+1. A destructor has the same name as the class, preceded by a tilde (~).
+2. It does not take any arguments and does not return a value.
+3. Only one destructor is allowed per class.
+4. Used to release resources like memory, file handles, etc.
+
+### Code example:
+```cpp
+class DestructorExample {
+public:
+    DestructorExample() {
+        cout << "Constructor called!" << endl;
+    }
+    ~DestructorExample() {
+        cout << "Destructor called!" << endl;
+    }
+};
+```
