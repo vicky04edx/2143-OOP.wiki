@@ -91,3 +91,5 @@ Sources:
 https://www.geeksforgeeks.org/encapsulation-in-cpp/
 
 https://www.programiz.com/cpp-programming/encapsulation
+
+Code Snippets: ChatGPT
