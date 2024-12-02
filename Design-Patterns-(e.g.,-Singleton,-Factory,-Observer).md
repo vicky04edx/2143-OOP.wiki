@@ -213,3 +213,5 @@ https://www.geeksforgeeks.org/implementation-of-singleton-class-in-cpp/
 https://refactoring.guru/design-patterns/factory-method/cpp/example
 
 https://www.geeksforgeeks.org/observer-pattern-c-design-patterns/
+
+Code snippets: ChatGPT
