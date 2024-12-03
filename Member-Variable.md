@@ -70,7 +70,16 @@ int main() {
     return 0;
 }
 ```
+## Types of Member Variables
+1. Instance Member Variables:
+- Tied to a specific object.
+- Each object has its own copy.
+- Example: brand and speed in the code above.
+2. Static Member Variables:
+- Shared across all objects of the class.
+- There is only one copy in memory, regardless of how many objects exist.
+- Example: carCount in the code above.
 
-Sources:
+Source:
 
 https://www.geeksforgeeks.org/cpp-variables/
