@@ -2,6 +2,7 @@
 - Templates in C++ are a mechanism for writing generic and reusable code. They allow you to define functions, classes, or data structures that work with any data type without rewriting the same code for different types.
 
 ![image](https://github.com/user-attachments/assets/2a38fb7a-5596-4c49-a794-5f27755e1389)
+
 Image from: https://www.geeksforgeeks.org/templates-cpp/
 
 ## Concepts:
