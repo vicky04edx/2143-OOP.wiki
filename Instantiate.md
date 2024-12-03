@@ -47,3 +47,7 @@ int main() {
     return 0;
 }
 ```
+
+Sources:
+
+https://www.geeksforgeeks.org/different-ways-to-instantiate-an-object-in-c-with-examples/
