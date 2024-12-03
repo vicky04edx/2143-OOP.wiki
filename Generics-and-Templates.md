@@ -64,7 +64,7 @@ int main() {
 }
 ```
 
-###Template vs. Generics:
+### Template vs. Generics:
 
 C++ Templates:
 
