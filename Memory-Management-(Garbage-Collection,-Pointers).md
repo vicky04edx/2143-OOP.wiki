@@ -4,7 +4,7 @@
 
 - Unlike some other programming languages, C++ does not have automatic garbage collection. Instead, it relies on pointers and uses the new and delete operators for managing dynamic memory.
 
-## Concepts
+## Concepts:
 ### 1. Pointers:
 
 - Pointers are variables that store the memory address of another variable.
@@ -55,4 +55,10 @@ int main() {
 - Occurs when dynamically allocated memory is not properly freed.
 Can result in the exhaustion of memory resources over time.
 
+Sources:
 
+https://www.programiz.com/cpp-programming/pointers
+
+https://www.javatpoint.com/cpp-memory-management
+
+https://www.geeksforgeeks.org/what-is-memory-leak-how-can-we-avoid/
