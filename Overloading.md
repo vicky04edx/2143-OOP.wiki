@@ -5,7 +5,7 @@
 - When you call an overloaded function or operator, the compiler decides which version to use by comparing the types of arguments you provided with the types specified in the definitions. This decision-making process is called overload resolution.
 
 ## Types of overloading:
-### 1. Method (function) Overloading: You can have multiple definitions for the same function name in the same scope. The definition of the function must differ from each other by the types and/or the number of arguments in the argument list. You cannot overload function declarations that differ only by return type.
+1. Method (function) Overloading: You can have multiple definitions for the same function name in the same scope. The definition of the function must differ from each other by the types and/or the number of arguments in the argument list. You cannot overload function declarations that differ only by return type.
 #### Code example:
 ```cpp
 #include <iostream>
@@ -39,7 +39,7 @@ int main() {
     return 0;
 }
 ```
-### 2. Operator Overloading: Redefining the behavior of operators for user-defined types (e.g., classes, structures).
+2. Operator Overloading: Redefining the behavior of operators for user-defined types (e.g., classes, structures).
 #### Code example:
 ```cpp
 #include <iostream>
