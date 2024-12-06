@@ -51,3 +51,5 @@ int main() {
 Sources:
 
 https://www.geeksforgeeks.org/different-ways-to-instantiate-an-object-in-c-with-examples/
+
+Code snippet: ChatGPT
