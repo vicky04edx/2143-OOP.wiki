@@ -79,3 +79,11 @@ public:
 |  2  | Can include member variables. | Member variables are not allowed.    |
 |  3  | A class can inherit only one abstract class.| A class can implement multiple interfaces.  |
 |  4  |Used to share behavior among related classes. | Used to enforce a contract. |
+
+Sources: 
+
+https://www.geeksforgeeks.org/pure-virtual-functions-and-abstract-classes/
+
+https://www.tutorialspoint.com/cplusplus/cpp_interfaces.htm
+
+Code snippet: ChatGPT
