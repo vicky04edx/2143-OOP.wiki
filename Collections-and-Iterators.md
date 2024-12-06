@@ -53,5 +53,8 @@ int main() {
 Sources:
  
 https://www.geeksforgeeks.org/iterators-c-stl/
+
 https://www.geeksforgeeks.org/different-ways-to-iterate-over-a-set-in-c/
+
+Code snippets: ChatGPT
 
