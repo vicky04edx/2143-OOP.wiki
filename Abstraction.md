@@ -60,3 +60,9 @@ Image from: https://www.geeksforgeeks.org/abstraction-in-cpp/
 
 ### How it differs from Encapsulation?
 - Abstraction focuses on hiding the implementation, but encapsulation focuses on hiding the data and ensuring controlled access via methods.
+
+Sources:
+
+https://www.geeksforgeeks.org/abstraction-in-cpp/ 
+
+Code snippets: ChatGPT
