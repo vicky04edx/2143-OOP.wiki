@@ -76,3 +76,5 @@ Consider a company:
 - Use class variables for constants or shared counters.
 
 Source: https://www.geeksforgeeks.org/difference-between-instance-variable-and-class-variable/ 
+
+Code snippets: ChatGPT
