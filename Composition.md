@@ -39,3 +39,5 @@ int main() {
 }
 ```
 Source: https://www.geeksforgeeks.org/object-composition-delegation-in-c-with-examples/ 
+
+Code snippets: ChatGPT
