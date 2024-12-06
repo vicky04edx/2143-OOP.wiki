@@ -69,3 +69,5 @@ int main() {
 - Use getter and setter methods (or properties in languages that support them) for controlled access.
 
 Source: https://stackoverflow.com/questions/16751269/oop-terminology-class-attribute-property-field-data-member 
+
+Code snippets: ChatGPT
