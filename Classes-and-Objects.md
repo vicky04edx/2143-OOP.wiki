@@ -74,3 +74,5 @@ int main() {
 - Avoid hardcoding object data—use constructors to initialize attributes.
 
 Source: https://www.geeksforgeeks.org/difference-between-class-and-object/ 
+
+Code snippets: ChatGPT
