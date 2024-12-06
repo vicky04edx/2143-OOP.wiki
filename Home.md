@@ -73,38 +73,38 @@ Welcome to the 2143-OOP wiki!
 [Method Overloading](./Method-Overloading)
 > Defining multiple methods in the same class with the same name but different parameter lists.
 
-Multiple Inheritance
-A class inherits from more than one base class, potentially leading to the diamond problem.
+[Multiple Inheritance](./Multiple-Inheritance)
+> A class inherits from more than one base class, potentially leading to the diamond problem.
 
-Object Relationships (Association, Aggregation, Composition)
-Define how objects interact: association (loose connection), aggregation (whole-part relationship), and composition (strong ownership).
+[Object Relationships (Association, Aggregation, Composition)](./Object-Relationships-(Association,-Aggregation,-Composition)
+> Define how objects interact: association (loose connection), aggregation (whole-part relationship), and composition (strong ownership).
 
-Object-Oriented Design Principles
-Guidelines like SOLID principles to ensure good OOP practices for scalable and maintainable software.
+[Object-Oriented Design Principles](./Object‐Oriented-Design-Principles)
+> Guidelines like SOLID principles to ensure good OOP practices for scalable and maintainable software.
 
-Operator Overloading
-Allows custom behavior for operators like +, -, and == in user-defined classes.
+[Operator Overloading](./Operator-Overloading)
+> Allows custom behavior for operators like +, -, and == in user-defined classes.
 
-Overloading
-The ability to define multiple functions or operators with the same name but different signatures.
+[Overloading](./Overloading)
+> The ability to define multiple functions or operators with the same name but different signatures.
 
-Overriding
-Replacing a base class method in a derived class with a new implementation.
+[Overriding](./Overriding)
+> Replacing a base class method in a derived class with a new implementation.
 
-Polymorphism
-The ability for different classes to be treated as instances of the same class through a common interface.
+[Polymorphism](./Polymorphism)
+> The ability for different classes to be treated as instances of the same class through a common interface.
 
-SOLID Principles
-A set of design principles for OOP: Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion.
+[SOLID Principles](./SOLID-Principles)
+> A set of design principles for OOP: Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion.
 
-Static Keyword
-Indicates that a member belongs to the class rather than an instance, shared across all objects of the class.
+[Static Keyword](./Static-Keyword)
+> Indicates that a member belongs to the class rather than an instance, shared across all objects of the class.
 
-Testing in OOP (Unit Testing, Test-Driven Development)
-Unit testing ensures individual components work as expected; TDD involves writing tests before implementation.
+[Testing in OOP (Unit Testing, Test-Driven Development)](./Testing-in-OOP-(Unit-Testing,-Test‐Driven-Development))
+> Unit testing ensures individual components work as expected; TDD involves writing tests before implementation.
 
-UML Diagrams and Modeling
-Unified Modeling Language (UML) provides visual representations of systems through diagrams like class, sequence, and activity diagrams.
+[UML Diagrams and Modeling](./UML-Diagrams-and-Modeling)
+> Unified Modeling Language (UML) provides visual representations of systems through diagrams like class, sequence, and activity diagrams.
 
-Virtual
-A keyword in C++ to enable runtime polymorphism, allowing derived class methods to override base class methods.
+[Virtual](./Virtual)
+> A keyword in C++ to enable runtime polymorphism, allowing derived class methods to override base class methods.
