@@ -81,44 +81,6 @@ int main() {
     return 0;
 }
 ```
-Resolved at runtime.
-
-
-
-class Animal {
-public:
-    virtual void speak() {
-        cout << "Animal makes a sound" << endl;
-    }
-};
-
-class Dog : public Animal {
-public:
-    void speak() override {
-        cout << "Dog barks" << endl;
-    }
-};
-
-class Cat : public Animal {
-public:
-    void speak() override {
-        cout << "Cat meows" << endl;
-    }
-int main() {
-    Animal* animal;
-    Dog dog;
-    Cat cat;
-
-    animal = &dog;
-    animal->speak(); // Calls Dog's speak() method
-
-    animal = &cat;
-    animal->speak(); // Calls Cat's speak() method
-
-    return 0;
-   }
-};
-```
 
 ## Key Benefits of Polymorphism
 - Code Reusability: Write code once and use it with different types.
