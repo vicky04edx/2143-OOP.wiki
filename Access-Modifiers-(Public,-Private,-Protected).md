@@ -95,3 +95,9 @@ int main() {
 - Use `private` by default to ensure encapsulation.
 - Use `protected` when designing for inheritance.
 - Use `public` sparingly for exposing only the necessary members.
+
+Sources:
+
+https://www.geeksforgeeks.org/access-modifiers-in-c/
+
+Code snippet: ChatGPT
