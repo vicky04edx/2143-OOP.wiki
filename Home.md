@@ -76,7 +76,7 @@ Welcome to the 2143-OOP wiki!
 [Multiple Inheritance](./Multiple-Inheritance)
 > A class inherits from more than one base class, potentially leading to the diamond problem.
 
-[Object Relationships (Association, Aggregation, Composition)](./Object-Relationships-(Association,-Aggregation,-Composition)
+[Object Relationships (Association, Aggregation, Composition)](./Object-Relationships-(Association,-Aggregation,-Composition))
 > Define how objects interact: association (loose connection), aggregation (whole-part relationship), and composition (strong ownership).
 
 [Object-Oriented Design Principles](./Object‐Oriented-Design-Principles)
